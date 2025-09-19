@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BG Changer</title>
+</head>
+<style>
+    body{
+        background: #212121;
+        color: #fff;
+    }
+</style>
+<body>
+    <h1>Click on start button to start and stop button to stop!</h1>
+    <button id="start">Start</button>
+    <button id="stop">Stop</button>
+</body>
+<script>
+
+    const button1 = document.querySelector('#start')
+    const button2 = document.querySelector('#stop')
+
+    const body = document.querySelector('body')
+    const start = button1.addEventListener('click', function(){
+        body.style.backgroundColor = 'blue'
+    })
+    const reset = setInterval(start, 1000)
+
+    const id = button2.addEventListener('click', function(){
+        clearInterval(reset)
+
+    })
+
+</script>
+</html>
